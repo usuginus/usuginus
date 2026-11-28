@@ -1,12 +1,14 @@
-<div align="center">
-  <h1>Hi there, I'm usuginus（うすぎぬ） 👋</h1>
-  <p>A software engineer from Japan with experience in Web Engineering, VR App Development, and Data Engineering.</p>
-
-  <a href="https://usuginus.github.io/introduction-spa/" target="_blank">
-    <img 
-      src="https://img.shields.io/badge/View%20My%20Portfolio-2575fc?style=flat&logo=rocket&logoColor=white&labelColor=2575fc&color=2575fc&link=https%3A%2F%2Fusuginus.github.io%2Fintroduction-spa%2F"
-      alt="View My Portfolio"
-      style="border-radius:12px;"
-    />
+<p align="center">
+  <a href="https://usuginus.github.io/my-portfolio/">
+    <img src="./assets/usuginus.svg" width="100%" alt="usuginus — click to visit my portfolio" />
   </a>
-</div>
+</p>
+
+<p align="center">
+  Hi, I'm <b>usuginus</b> (うすぎぬ), a software engineer in Tokyo.<br />
+  I love audio, VR, crypto, AI — and anything entertaining.
+</p>
+
+<p align="center">
+  <sub>Web Development · VR Development · Data Engineering · Observability Engineering · Hardware Prototyping</sub>
+</p>
