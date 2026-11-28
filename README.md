@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://usuginus.github.io/my-portfolio/">
-    <img src="./assets/usuginus.svg" width="1280" height="300" alt="usuginus — click to visit my portfolio" />
+    <img src="https://raw.githubusercontent.com/usuginus/usuginus/main/assets/usuginus.svg" width="1280" height="300" alt="usuginus — click to visit my portfolio" />
   </a>
 </p>
 
