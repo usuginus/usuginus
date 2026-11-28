@@ -1,6 +1,9 @@
 <p align="center">
-  <a href="https://usuginus.github.io/my-portfolio/">
-    <img src="https://raw.githubusercontent.com/usuginus/usuginus/main/assets/usuginus.svg" width="1280" height="300" alt="usuginus — click to visit my portfolio" />
+  <a href="https://usuginus.github.io/my-portfolio/#gh-dark-mode-only">
+    <img src="https://raw.githubusercontent.com/usuginus/usuginus/main/assets/usuginus-dark.svg" width="1280" height="300" alt="usuginus — click to visit my portfolio" />
+  </a>
+  <a href="https://usuginus.github.io/my-portfolio/#gh-light-mode-only">
+    <img src="https://raw.githubusercontent.com/usuginus/usuginus/main/assets/usuginus-light.svg" width="1280" height="300" alt="usuginus — click to visit my portfolio" />
   </a>
 </p>
 
